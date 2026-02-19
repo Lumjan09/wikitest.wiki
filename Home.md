@@ -34,6 +34,7 @@ Ziel ist es, den Umgang mit Wikis, Markdown und externen Inhalten zu üben.
 
 
 ## Beispielbild aus GitHub Gist
-
+![alt](
+https://github.com/user-attachments/assets/75c22a43-71a4-48df-a80f-1855d3b6f956)
 https://github.com/user-attachments/assets/75c22a43-71a4-48df-a80f-1855d3b6f956
 
