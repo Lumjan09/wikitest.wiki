@@ -10,9 +10,11 @@ Hier werden:
 - Bilder aus Gists verwendet und beschrieben
 
 Ziel ist es, den Umgang mit Wikis, Markdown und externen Inhalten zu üben.
-![lizensfrei](https://github.com/user-attachments/assets/94fe37b4-d39b-4f7d-bb8a-d0adff8c37d3)
+
 
 ## Beispielbild aus GitHub Gist
+<img width="888" height="606" alt="lizensfreies_bild" src="https://github.com/user-attachments/assets/ee789260-a685-4215-9994-5e60ac62f244" />
+
 
 
 ## Beispielcode aus GitHub Gist
