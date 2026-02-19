@@ -35,6 +35,5 @@ Ziel ist es, den Umgang mit Wikis, Markdown und externen Inhalten zu üben.
 
 ## Beispielbild aus GitHub Gist
 
-<img width="888" height="606" alt="lizensfreies_bild" src="https://github.com/user-attachments/assets/a8cff803-e1b5-4c79-bb1c-06d446fd030e" />
-
+https://github.com/user-attachments/assets/75c22a43-71a4-48df-a80f-1855d3b6f956
 
