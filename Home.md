@@ -1,4 +1,5 @@
 # Willkommen im Wiki „wikitest“
+![IMG_3098](https://github.com/user-attachments/assets/28852363-f0cc-4d36-bf75-a9487bd6ff41)
 
 Dieses Wiki dient als Test- und Übungswiki für GitHub Wikis.
 
