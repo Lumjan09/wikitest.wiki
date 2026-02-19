@@ -11,7 +11,8 @@ Hier werden:
 
 Ziel ist es, den Umgang mit Wikis, Markdown und externen Inhalten zu üben.
 
-
+## Beispielbild aus GitHub Gist
+![IMG_8168](https://github.com/user-attachments/assets/f9b1c982-26df-4b28-9e5b-27eb53ca9f54)
 
 ## Beispielcode aus GitHub Gist
 
@@ -35,6 +36,5 @@ Ziel ist es, den Umgang mit Wikis, Markdown und externen Inhalten zu üben.
 </html>
 
 
-## Beispielbild aus GitHub Gist
-![IMG_8168](https://github.com/user-attachments/assets/f9b1c982-26df-4b28-9e5b-27eb53ca9f54)
+
 
