@@ -1,5 +1,5 @@
 # Willkommen im Wiki „wikitest“
-<img width="888" height="606" alt="lizensfreies_bild" src="https://github.com/user-attachments/assets/f8b11aa9-b8ac-42ad-b9c4-16916a09a593" />
+
 
 
 Dieses Wiki dient als Test- und Übungswiki für GitHub Wikis.
